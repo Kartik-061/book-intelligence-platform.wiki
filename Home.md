@@ -54,10 +54,8 @@ BookIQ is an AI-powered book intelligence platform built with Django REST Framew
 - books.toscrape.com   →   BeautifulSoup scraper   →   CSV
 - Project Gutenberg (gutendex.com)   →   REST API   →   JSON
 - Open Library   →    API   →   JSON
-
        ↓
 - Deduplication (title + author match)
-
        ↓
 - SQLite (structured data) + ChromaDB (embeddings)
 
